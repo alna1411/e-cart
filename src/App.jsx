@@ -1,0 +1,28 @@
+
+import './App.css'
+import Home from './pages/Home'
+import Carts from './pages/Carts'
+import Wishlist from './pages/Wishlist'
+import View from './pages/View'
+import Pnf from './pages/Pnf'
+import { Route, Routes } from 'react-router-dom'
+import Footer from './components/Footer'
+function App() {
+
+
+  return (
+    <>
+   
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/cart" element={<Carts />} />
+        <Route path="/wishlist" element={<Wishlist />} />
+        <Route path="/:id/view" element={<View />} />
+        <Route path="/*" element={<Pnf />} />
+      </Routes>
+      <Footer/>
+    </>
+  )
+}
+
+export default App
